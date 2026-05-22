@@ -1,4 +1,4 @@
-# Live demo hints
+# Live demo documentation
 
 Copy-paste blocks for the interactive segment. Paths are relative to the repo root.
 
